@@ -1,0 +1,611 @@
+
+<?php include_once("../include/inc_head.php");?>
+</head>
+
+<body>
+<?php include("inc_top.php");?>
+		<div class="main_video">
+			<!-- <video loop muted autoplay>
+				<source src="../images/main/main_vi.mp4" type="video/mp4">
+			</video> -->
+            <img src="../images/main/main_banner02.png" alt="">
+			<div class="v_t_box">
+				<p>SCROLL</p>
+				<p>DOWN</p>
+				<img src="../images/main/down.png" alt="">
+			</div>
+		</div>
+        <div id="videoPopup" class="popup-overlay" style="display: flex;">
+            <!-- <div class="popup-content">
+                <div class="iframe-container">
+                    <iframe 
+                        src="https://www.youtube.com/embed/BAkFkkVHXLc?autoplay=1&vq=hd1080&controls=0&rel=0&modestbranding=1&showinfo=0&si=KoThY2_H2_AFXQXa" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div> -->
+            <div class="videoTop">
+                <div class="popup-tab-buttons" style="display: flex; margin-bottom: 10px;">
+                    <button id="tabEn" class="tab-btn active" style="margin: 0;">ENGLISH</button>
+                    <button id="tabAr" class="tab-btn">اللغة العربية</button>
+                </div>
+                <button id="popupCloseBtn">X</button>
+            </div>
+            <div class="popup-content en-video">
+                <div class="iframe-container">
+                    <!-- <iframe 
+                        src="https://www.youtube.com/embed/BAkFkkVHXLc?autoplay=0&vq=hd1080&controls=0&rel=0&modestbranding=1&showinfo=0&si=KoThY2_H2_AFXQXa" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe> -->
+                    <iframe
+                        src="https://www.youtube.com/embed/BAkFkkVHXLc?autoplay=1&vq=hd1080&controls=0&rel=0&modestbranding=1&showinfo=0"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+            <div class="popup-content ar-video" style="display: none;">
+                <div class="iframe-container">
+                    <!-- <iframe 
+                        src="https://www.youtube.com/embed/Faq82cQSstw?autoplay=0&vq=hd1080&controls=0&rel=0&modestbranding=1&showinfo=0&si=CKVR0PEJvznEDBkb" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe> -->
+                    <iframe
+                        src="https://www.youtube.com/embed/Faq82cQSstw?vq=hd1080&controls=0&rel=0&modestbranding=1&showinfo=0"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        
+        
+        
+        
+        <section class="main_aboutus">
+            <div class="inner">
+                <div class="title frist_title">
+                    <!-- <div><img src="../images/main/title_top.png" alt=""></div> -->
+                    <h2>ABOUT US</h2>
+                </div>
+                <div class="about_content">
+                    <div class="about_left">
+                        <h3>EPSS Global은 2017년에 설립되어 <br>자동차 부품 공급뿐만 아니라 첨단 기술 지원 서비스까지 제공하고 있습니다.</h3>
+                        <p>
+                            2023년부터는 방산 부분 사업을 추가하여 국내 주요 방산기업과 협업하고 있으며, 
+                            지속 가능한 성장과 새로운 사업 기회를 모색하기 위해 해외 업체와도 파트너 체결을 하고 있습니다.
+                        </p>
+                        <div class="view_more">
+                            <p>View more</p>
+                            <div>
+                                <a href="business_vision.html"><img src="../images/main/view_more.png" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about_right">
+                        <img src="../images/main/about_right2.png" alt=""> 
+                    </div>
+                </div>
+                <div class="about_bot">
+                    <ul class="about_bot_box">
+                        <li>
+                            <img src="../images/main/about_bot1.png" alt="">
+                            <p>환경경영을 통한 생산제품 경쟁력<br>강화와 에너지 절약 목표</p>
+                        </li>
+                        <li class="about_list_circle"></li>
+                        <li>
+                            <img src="../images/main/about_bot2.png" alt="">
+                            <p>공정한 협력업체의 선정과 지정된<br>협력업체를 파트너로 인식</p>
+                        </li>
+                        <li class="about_list_circle"></li>
+                        <li>
+                            <img src="../images/main/about_bot3.png" alt="">
+                            <p>윤리경영의 실천과 직무별 교육을<br>통한 효율적 부서 운용</p>
+                        </li>
+                        <li class="about_list_circle"></li>
+                        <li>
+                            <img src="../images/main/about_bot4.png" alt="">
+                            <p>고객만족의 실현을 위해 품질향상과<br>기업경쟁력확보</p>
+                        </li>
+                    </ul>
+                </div>
+            </div><!-- inner-->
+        </section>
+        <section class="ups_business section_wrap">
+            <!-- <div class="inner">
+                <div class="title">
+                    <div><img src="../images/main/title_top.png" alt=""></div>
+                    <h2>UPS BUSINESS</h2>
+                    <p>KS, ISO9001, ISO14001, AS9100을 통한 엄격한 품질관리 및 친환경적 운영 시스템을 통해 전력전자<br>분야의 솔루션 개발뿐만 아니라 철저한 사후관리와 함께 고객 제일주의를 실현하고 있습니다.</p>
+                </div>
+                <div class="view_more ups_view_more">
+                    <p>View more</p>
+                    <div>
+                        <a href="../hyundai/bbs/board.php?bo_table=ups"><img src="../images/main/view_more.png" alt=""></a>
+                    </div>
+                </div>
+            </div> -->
+        </section>
+        <div class="banner">
+            <div class="container bg">
+            </div>
+        </div>
+        <section class="defense_business section_wrap">
+            <div class="inner">
+                <div class="title">
+                    <!-- <div><img src="../images/main/title_top.png" alt=""></div> -->
+                    <h2>사업영역</h2>
+                    <p>다양한 산업에서 축적한 경험을 바탕으로, 자동차 부품부터 방산, 경영 컨설팅에 이르기까지 <br>고객의 성장을 지원하는 파트너로서의 역할을 충실히 수행하고 있습니다.</p>
+                </div>
+            </div>
+        </section>
+        <div class="def_list_wrap">
+            <ul class="def_list_box">
+                <li>
+                    <a href="#"><img src="../images/main/main_parts.png" alt=""></a>
+                    <div class="hover_box">
+                        <div class="hover_txt">
+                            <h3>자동차 부품</h3>
+                            <div>
+                                <a class="hover_view_more_box" href="parts.html">
+                                    <p>View more</p>
+                                    <div>
+                                        <img src="../images/main/view_more_hover.png" alt="">
+                                    </div>  
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <a href="#"><img src="../images/main/main_def.png" alt=""></a>
+                    <div class="hover_box">
+                        <div class="hover_txt">
+                            <h3>방산</h3>
+                            <div>
+                                <a class="hover_view_more_box" href="defense.html">
+                                    <p>View more</p>
+                                    <div>
+                                        <img src="../images/main/view_more_hover.png" alt="">
+                                    </div>  
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <a href="#"><img src="../images/main/main_consulting.png" alt=""></a>
+                    <div class="hover_box">
+                        <div class="hover_txt">
+                            <h3>컨설팅</h3>
+                            <div>
+                                <a class="hover_view_more_box" href="consulting.html">
+                                    <p>View more</p>
+                                    <div>
+                                        <img src="../images/main/view_more_hover.png" alt="">
+                                    </div>  
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <!-- <section class="rnd section_wrap">
+            <div class="inner">
+                <div class="rnd_title title">
+                    <div><img src="../images/main/title_top.png" alt=""></div>
+                    <h2>R&D Center</h2>
+                    <p>21세기 첨단 전력 · 방위산업분야의 무한한 가능성에 끊임없이<br>도전하여 세계적인 전력분야 회사로 발돋음 할 수 있도록 연구개발 활동에 매진하고 있습니다.</p>
+                </div>
+                <div class="research_wrap">
+                   <div class="research_box">
+                       <div class="research_pic">
+                            <img src="../images/main/main_research.jpg" alt="">
+                       </div>
+                        <div class="rnd_txt_box">
+                            <h3>연구소 개요</h3>
+                            <p>전력전자개발 및 군 장비 시스템 설계<br>연구개발 · 관리 운영</p>
+                            <div class="view_more rnd_view_more">
+                                <p>View more</p>
+                                <div>
+                                   <a href="rnd_sum.html"><img src="../images/main/view_more.png" alt=""></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="research_box research_box2">
+                       <div class="research_pic">
+                            <img src="../images/main/main_research2.jpg" alt="">
+                       </div>
+                        <div class="rnd_txt_box">
+                            <h3>연구분야</h3>
+                            <p>전력전자산업과 방위산업 운영<br>시스템 설계 연구 및 솔루션 개발</p>
+                            <div class="view_more rnd_view_more">
+                                <p>View more</p>
+                                <div>
+                                   <a href="rnd_field.html"><img src="../images/main/view_more.png" alt=""></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+        <section class="partenr section_wrap">
+            <div class="inner">
+                <div class="partner_title title">
+                    <!-- <div><img src="../images/main/title_top.png" alt=""></div> -->
+                    <h2>PARTNERS</h2>
+                    <p>EPSS와 함께 글로벌 시장을 선도하는 세계 일류 기업</p>
+                </div>
+            </div>
+            <div class="partenr_inner">
+                <!-- Slider main container -->
+                <div class="swiper">
+                  <!-- Additional required wrapper -->
+                  <div class="swiper-wrapper">
+                    <!-- Slides -->
+                    <!-- <div class="swiper-slide">
+                        <img src="../images/main/partner1.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner2.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner3.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner4.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner5.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner6.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner7.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner8.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner9.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner10.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner11.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner12.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner13.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner14.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner15.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner16.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner17.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner18.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner19.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner20.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner21.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner22.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner23.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner24.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner25.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner26.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner27.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner28.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner29.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner30.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner31.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner32.png" alt="">
+                    </div>
+					<div class="swiper-slide">
+                        <img src="../images/main/partner33.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner34.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner35.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner36.png" alt="">
+                    </div> -->
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner37.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner38.png" alt="">
+                    </div>
+                    <!-- <div class="swiper-slide">
+                        <img src="../images/main/partner39.png" alt="">
+                    </div> -->
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner40.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner41.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner42.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner43.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner44.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner45.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner46.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner47.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner48.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner49.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner50.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner51.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner52.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner53.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner54.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner55.png" alt="">
+                    </div>
+                    <!-- <div class="swiper-slide">
+                        <img src="../images/main/partner56.png" alt="">
+                    </div> -->
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner57.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner58.png" alt="">
+                    </div>
+                    <!-- <div class="swiper-slide">
+                        <img src="../images/main/partner59.png" alt="">
+                    </div> -->
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner60.png" alt="">
+                    </div>
+                    <!-- <div class="swiper-slide">
+                        <img src="../images/main/partner61.png" alt="">
+                    </div> -->
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner62.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner63.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner64.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner65.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/main/partner66.png" alt="">
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-button-prev prev_btn"></div>
+                <div class="swiper-button-next next_btn"></div>
+            </div>
+                
+        </section>
+        <?php include("../include/inc_tail.php");?>
+		<script> document.getElementById('vid').play(); </script>
+		<script>
+     const swiper = new Swiper('.swiper', {
+  // Optional parameters
+  direction: 'horizontal',
+  loop: true,
+  autoplay: {
+    delay:3000,
+    disableOnInteraction: false,
+  },
+  slidesPerView: 10,
+  spaceBetween: 0,
+  breakpoints : { // 반응형 설정이 가능 width값으로 조정
+  1024 : {
+    slidesPerView : 5,
+  },
+  768 : {
+    slidesPerView : 4,
+	spaceBetween: -40,
+  },
+   425 : {
+    slidesPerView : 2,
+	spaceBetween: -20,
+  },
+},
+
+
+
+  // If we need pagination
+  pagination: {
+    el: '.swiper-pagination',
+  },
+
+  // Navigation arrows
+  navigation: {
+    nextEl: '.next_btn',
+    prevEl: '.prev_btn',
+  },
+
+  // And if we need scrollbar
+  scrollbar: {
+    el: '.swiper-scrollbar',
+  },
+});
+
+// function closePopup() {
+//         const popup = document.getElementById('videoPopup');
+//         popup.style.display = 'none';
+
+
+//         sessionStorage.setItem('popupClosed', 'true');
+//     }
+
+
+//     window.onload = function () {
+//         const popup = document.getElementById('videoPopup');
+
+
+//         if (!sessionStorage.getItem('popupClosed')) {
+//             popup.style.display = 'flex';
+
+
+//             popup.addEventListener('click', function (e) {
+
+//                 if (e.target === popup) {
+//                     closePopup();
+//                 }
+//             });
+//         }
+//     };
+
+// document.addEventListener("DOMContentLoaded", function () {
+//     const videoPopup = document.getElementById("videoPopup");
+
+//     if (videoPopup) {
+//         videoPopup.addEventListener("click", function (event) {
+//             if (event.target === videoPopup) {
+//                 videoPopup.remove();
+//             }
+//         });
+//     }
+// });
+document.addEventListener("DOMContentLoaded", function () {
+    const videoPopup = document.getElementById("videoPopup");
+    const tabEn = document.getElementById("tabEn");
+    const tabAr = document.getElementById("tabAr");
+    const enVideoBox = document.querySelector(".en-video");
+    const arVideoBox = document.querySelector(".ar-video");
+    const enIframe = enVideoBox.querySelector("iframe");
+    const arIframe = arVideoBox.querySelector("iframe");
+
+    // 기본 src 저장 (autoplay 없는 버전)
+    const enSrc = "https://www.youtube.com/embed/BAkFkkVHXLc?vq=hd1080&controls=0&rel=0&modestbranding=1&showinfo=0";
+    const arSrc = "https://www.youtube.com/embed/Faq82cQSstw?vq=hd1080&controls=0&rel=0&modestbranding=1&showinfo=0";
+
+    function playVideo(target, iframe, src) {
+        tabEn.classList.remove("active");
+        tabAr.classList.remove("active");
+        target.classList.add("active");
+
+        enVideoBox.style.display = "none";
+        arVideoBox.style.display = "none";
+
+        // 모든 영상 멈춤
+        enIframe.src = "";
+        arIframe.src = "";
+
+        // 선택된 영상만 보여주고 autoplay로 다시 로드
+        if (target === tabEn) {
+            enVideoBox.style.display = "block";
+            enIframe.src = enSrc + "&autoplay=1";
+        } else {
+            arVideoBox.style.display = "block";
+            arIframe.src = arSrc + "&autoplay=1";
+        }
+    }
+
+    tabEn.addEventListener("click", () => playVideo(tabEn, enIframe, enSrc));
+    tabAr.addEventListener("click", () => playVideo(tabAr, arIframe, arSrc));
+
+    // 팝업 외부 클릭 시 닫기
+    if (videoPopup) {
+        videoPopup.addEventListener("click", function (event) {
+            if (event.target === videoPopup) {
+                videoPopup.remove();
+            }
+        });
+    }
+
+    const popupCloseBtn = document.getElementById("popupCloseBtn");
+    if (popupCloseBtn) {
+        popupCloseBtn.addEventListener("click", function () {
+            videoPopup.remove();
+        });
+    }
+});
+
+
+
+</script>
+		
+    </body>
+</html>

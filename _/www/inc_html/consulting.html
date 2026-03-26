@@ -1,0 +1,111 @@
+<?php
+include_once("../include/inc_head.php");
+
+?>
+</head>
+
+
+
+<body>
+<?php include("inc_top.php");?>
+
+    <div class="rnd_top_pic">
+        <div class="top_wrap">
+            <h2>사업영역</h2>
+        </div>
+    </div>
+    <div class="tab_menu_wrap business">
+        <div class="inner">
+            <ul>
+                <li>
+                    <a href="parts.html">
+                        자동차 부품
+                    </a>
+                </li>
+                <li>
+                    <a href="defense.html">
+                        방산
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="consulting.html">
+                        컨설팅
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <section class="section_wrap">
+        <div class="inner">
+            <div class="title epss">
+                <h2>컨설팅</h2>
+                <img src="../images/rnd/consulting.png" style="width: 100%; margin-top: 30px;">
+                <p>
+                    EPSS GLOBAL은 자본과 기술을 보유하고 있으나, 군수시장 진입에 어려움을 겪고 있는 업체들을 발굴하여 <br>
+                    이들의 혁신적 아이디어 또는 우수기술을 국방분야에 적용시킬 수 있도록 지원하고 있습니다.
+                </p>
+            </div>
+            <div class="rnd_field_wrap cons">
+                <div class="field_box cons">
+                    <div>
+                        <img src="../images/rnd/cons01.png" alt="" width="90%">
+                    </div>
+                </div>
+                <div class="field_box cons">
+                    <h3>1. 기술 컨설팅</h3>
+                    <p>
+                        - 보유기술의 무기체계 활용(무인자동차, 로봇, 방산분야 진출 지원)
+                    </p>
+                    <p>
+                        - 부품 국산화 개발
+                    </p>
+                    <p>
+                        - 방산기술 공동 개발, 기술 협력 등
+                    </p>
+                    <h3>2. 경영 컨설팅</h3><button onclick="togglePDFLinks()">더보기</button>
+                    <p>
+                        - 국방벤처사업에 참여할 수 있도록 국방과학연구소, 국방기술품질원, 국방기술진흥연구소 등 정부기관 연결
+                    </p>
+                    <p>
+                        - 국내.외 방산시장 진입을 위한 마케팅
+                    </p>
+                    <p>
+                        - 대내외 환경 변화에 따른 사업 전환
+                    </p>
+
+                    <!-- PDF 링크 목록 -->
+                    <div id="pdf-links" class="pdf-links">
+                        <a href="../pdf/brochure(drone).pdf" download>brochure(drone).pdf</a>
+                        <a href="../pdf/brochure(bodycam).pdf" download>brochure(bodycam).pdf</a>
+                        <a href="../pdf/brochure(shoe).pdf" download>brochure(shoe).pdf</a>
+                        <a href="../pdf/brochure(combat gear).pdf" download>brochure(combat gear).pdf</a>
+                        <a href="../pdf/brochure(thermal imaging solution).pdf" download>brochure(thermal imaging solution).pdf</a>
+                    </div>
+
+                    <h3>3. 기타 컨설팅</h3>
+                    <p>
+                        - 절충교역 등 방산 관련 지원
+                    </p>
+                    <p>
+                        - 방위사업 관련 제안서 등 행정서류 작성 지원
+                    </p>
+                    <p>
+                        - 방산 조달, 계약 절차, 방법 등
+                    </p>
+                </div>
+
+            </div>
+        </div><!-- inner -->
+    </section>
+    <?php include("../include/inc_tail.php");?>
+	<script>
+
+
+        function togglePDFLinks() {
+            const links = document.getElementById('pdf-links');
+            links.classList.toggle('show'); // 클래스 토글
+        }
+	</script>
+</body>
+
+</html>

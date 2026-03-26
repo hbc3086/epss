@@ -1,0 +1,119 @@
+<?php include_once("../include/inc_head.php");?>
+
+<body>
+<?php include("inc_top.php");?>
+
+    <div class="rnd_top_pic">
+        <div class="top_wrap">
+            <h2>R&D CENTER</h2>
+        </div>
+    </div>
+    <div class="rnd_tab_wrap">
+        <div class="inner">
+            <ul>
+                <li>
+                    <a href="rnd_sum.html">
+                        연구소 개요
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="rnd_field.html">
+                        연구분야
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <section class="section_wrap">
+        <div class="inner">
+            <div class="title">
+                <div><img src="../images/main/title_top.png" alt=""></div>
+                <h2>연구분야</h2>
+            </div>
+            <div class="rnd_field_wrap">
+                <div class="field_box">
+                    <h3>방위산업 연구</h3>
+                    <p>
+                        방위산업 연구는 지상장비와 해상장비, 그리고 항공장비에 이르기까지 폭 넓은<br>
+                        군 프로젝트 참여를 통한 축적된 제품설계, 개발 노하우를 적용한 핵심부품 개발을 담당하고 있습니다.
+                    </p>
+                    <ul>
+                        <li>
+                            <img src="../images/rnd/land.png" alt="">
+                        </li>
+                        <li class="rnd_circle"></li>
+                        <li>
+                            <img src="../images/rnd/sea.png" alt="">
+                        </li>
+                        <li class="rnd_circle"></li>
+                        <li>
+                            <img src="../images/rnd/air.png" alt="">
+                        </li>
+                    </ul>
+                </div>
+                <!-- Slider main container -->
+                <div class="swiper rnd_swiper">
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                        <!-- Slides -->
+                        <div class="swiper-slide">
+                            <img src="../images/rnd/army.png" alt="">
+                        </div>
+                        <div class="swiper-slide">
+                             <img src="../images/rnd/s_1.png" alt="">
+                        </div>
+                        <div class="swiper-slide">
+                             <img src="../images/rnd/jet.png" alt="">
+                        </div>
+                    </div>
+                    <!-- If we need pagination -->
+                    <div class="swiper-pagination rnd_bullet"></div>
+
+                    <!-- If we need navigation buttons -->
+                    <div class="swiper-button-prev ar_prev"></div>
+                    <div class="swiper-button-next ar_next"></div>
+                </div>
+            </div>
+            <div class="field_box2">
+                    <div>
+                        <img src="../images/rnd/elect.png" alt="">
+                    </div>
+                    <div class="last_fil_t">
+                        <h3>전력기기 연구</h3>
+                        <p>
+                            전력기기 연구는 독자적 설계 및 해석능력을 갖추고 주요 전력기기 및 시스템을 개발,<br>
+                            적용하는 일을 담당하고 있습니다.(UPS, 정류기, 충전기 등)<br>
+                            고효율, 고품질 제품을 개발하는 한편, 다양한 제어기술 및 스마트 기술을 적용한 첨단<br>시스템 및 신제품 연구로 신기술 영역을 확대하고 있습니다.
+                        </p>
+                    </div>
+                </div>
+        </div><!-- inner -->
+    </section>
+    <?php include("../include/inc_tail.php");?>
+	<script>
+		const rnd_swiper = new Swiper('.rnd_swiper', {
+		  // Optional parameters
+		  direction: 'horizontal',
+		  loop: true,
+
+
+		  // If we need pagination
+		  pagination: {
+			el: '.swiper-pagination',
+		  },
+
+		  // Navigation arrows
+		  navigation: {
+			nextEl: '.ar_next',
+			prevEl: '.ar_prev',
+		  },
+
+		  // And if we need scrollbar
+		  scrollbar: {
+			el: '.swiper-scrollbar',
+		  },
+		});
+	</script>
+</body>
+
+</html>

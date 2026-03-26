@@ -1,0 +1,106 @@
+<?php include_once("../include/inc_head.php");?>
+
+<body>
+<?php include("inc_top.php");?>
+
+    <div class="rnd_top_pic">
+        <div class="top_wrap">
+            <h2>사업영역</h2>
+        </div>
+    </div>
+    <div class="tab_menu_wrap business">
+        <div class="inner">
+            <ul>
+                <li>
+                    <a href="parts.html">
+                        자동차 부품
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="defense.html">
+                        방산
+                    </a>
+                </li>
+                <li>
+                    <a href="../../epss/bbs/board.php?bo_table=consult">
+                        컨설팅
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <section class="section_wrap">
+        <div class="inner">
+            <div class="title epss">
+                <!-- <div><img src="../images/main/title_top.png" alt=""></div> -->
+                <h2>방산</h2>
+                <img src="../images/rnd/defense.png" style="width: 100%; margin-top: 30px;">
+                <p>
+                    EPSS GLOBAL은 국내 주요 방산업체에 Ball Spline Shaft 및 Motor on Caliper (MoC), <br>Actuator, MoC Controller 등 Brake system을 공급하고 있습니다. <br><br>
+                    또한, 전략적 파트너와의 협력을 통해 감시장비, 무인전술로봇 등 다양한 첨단 제품으로의 사업 확장을 시도하고 있습니다.
+                </p>
+            </div>
+            <div class="rnd_field_wrap def">
+                <div class="field_box def">
+                    <div>
+                        <div class="left">
+                            <img src="../images/rnd/halfshaft01.png" alt="">
+                            <img src="../images/rnd/halfshaft02.png" alt="">
+                        </div>
+                        <div class="right">
+                            
+                            <p>소형전술차량<br>Halfshaft 납품</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="left">
+                            <img src="../images/rnd/driveshaft01.png" alt="">
+                            <img src="../images/rnd/driveshaft02.png" alt="">
+                            
+                        </div>
+                        <div class="right">
+                            <p>수소동력 경전술 차량<br>Drive shaft 개발</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="left">
+                            <img src="../images/rnd/splineshaft03.png" alt="">
+                            <img src="../images/rnd/splineshaft02.png" alt="">
+                            
+                        </div>
+                        <div class="right">
+                            <p>무인수색차량<br>Brake, Ball spline shaft, Controller 공급</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- inner -->
+    </section>
+    <?php include("../include/inc_tail.php");?>
+	<script>
+		const rnd_swiper = new Swiper('.rnd_swiper', {
+		  // Optional parameters
+		  direction: 'horizontal',
+		  loop: true,
+
+
+		  // If we need pagination
+		  pagination: {
+			el: '.swiper-pagination',
+		  },
+
+		  // Navigation arrows
+		  navigation: {
+			nextEl: '.ar_next',
+			prevEl: '.ar_prev',
+		  },
+
+		  // And if we need scrollbar
+		  scrollbar: {
+			el: '.swiper-scrollbar',
+		  },
+		});
+	</script>
+</body>
+
+</html>

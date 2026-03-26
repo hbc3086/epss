@@ -1,0 +1,150 @@
+<?php include_once("../include/inc_head.php");?>
+
+<body>
+<?php include("inc_top.php");?>
+
+    <div class="rnd_top_pic">
+        <div class="top_wrap">
+            <h2>Business Area</h2>
+        </div>
+    </div>
+    <div class="tab_menu_wrap business">
+        <div class="inner">
+            <ul>
+                <li>
+                    <a href="parts.html">
+                        Automobile Parts Trading
+                    </a>
+                </li>
+                <li>
+                    <a href="defense.html">
+                        Defense Business
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="consulting.html">
+                        Consulting
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <section class="section_wrap">
+        <div class="inner">
+            <div class="title epss">
+                <!-- <div><img src="/images/main/title_top.png" alt=""></div> -->
+                <h2>CONSULTING</h2>
+                <p>
+                    EPSS Global discovers companies that have capital and technology but are having diffuculty entering the defense market and supports them in applying their ideas or excellent technologies to the defense sector.
+                </p>
+            </div>
+            <div class="rnd_field_wrap">
+                <div class="field_box cons">
+                    <!-- <h3>Thermal</h3> -->
+                    <div>
+                        <img src="/images/rnd/cons01_en.png" alt="" width="90%">
+                    </div>
+
+                </div>
+                <div class="field_box cons">
+                    <h3>1. Technical Consulting</h3>
+                    <p>
+                        - Utilization of existing technology as a weapon system(support for entry into unmanned vehicles, robots, and defense industry);
+                    </p>
+                    <p>
+                        - Development of local production of parts;
+                    </p>
+                    <p>
+                        - Joint development of defense technology, technical cooperation, etc.
+                    </p>
+                    <h3>2. Management Consulting</h3><button onclick="togglePDFLinks()">More view</button>
+                    <p>
+                        - Link to government agencies such as Agency for Defense Development(ADD), Defense Agency for Technology and Quality(DTaQ), and Korea Research Institute for defense 
+                        Technology planning and advancement(KRIT) to participate in defense venture projects;
+                    </p>
+                    <p>
+                        - Marketing to enter domestic and international defense markets;
+                    </p>
+                    <p>
+                        - Business transition according to changes in internal and external environments.
+                    </p>
+
+                    <!-- PDF 링크 목록 -->
+                    <div id="pdf-links" class="pdf-links">
+                        <a href="/pdf/brochure(drone).pdf" download>brochure(drone).pdf</a>
+                        <a href="/pdf/brochure(bodycam).pdf" download>brochure(bodycam).pdf</a>
+                        <a href="/pdf/brochure(shoe).pdf" download>brochure(shoe).pdf</a>
+                        <a href="/pdf/brochure(combat gear).pdf" download>brochure(combat gear).pdf</a>
+                        <a href="/pdf/brochure(thermal imaging solution).pdf" download>brochure(thermal imaging solution).pdf</a>
+                    </div>
+                    <h3>3. Other Consulting</h3>
+                    <p>
+                        - Defense industry-related support such as offset trade;
+                    </p>
+                    <p>
+                        - Support for preparing administrative documents such as proposals related to defense projects;
+                    </p>
+                    <p>
+                        - Defense procurement, contract procedures, methods, etc.
+                    </p>
+                </div>
+            </div>
+            <!-- <div class="rnd_field_wrap epss">
+                <div class="field_box">
+                    <h3>Management consulting</h3>
+                    <p>
+                        - Domestic marketing targeting defense system and subsidiary system companies and related government agencies
+                    </p>
+                    <p>
+                        - Business conversion due to changes in internal and external environments
+                    </p>
+                </div>
+            </div>
+            <div class="rnd_field_wrap epss">
+                <div class="field_box">
+                    <h3>Other Consulting</h3>
+                    <p>
+                        - Defense-related support such as compromised trade
+                    </p>
+                    <p>
+                        - Support for the preparation of administrative documents such as proposals related to defense projects
+                    </p>
+                    <p>
+                        - Defense procurement, contract procedures, methods, etc
+                    </p>
+                </div>
+            </div> -->
+        </div><!-- inner -->
+    </section>
+    <?php include("../include/inc_tail.php");?>
+	<script>
+		const rnd_swiper = new Swiper('.rnd_swiper', {
+		  // Optional parameters
+		  direction: 'horizontal',
+		  loop: true,
+
+
+		  // If we need pagination
+		  pagination: {
+			el: '.swiper-pagination',
+		  },
+
+		  // Navigation arrows
+		  navigation: {
+			nextEl: '.ar_next',
+			prevEl: '.ar_prev',
+		  },
+
+		  // And if we need scrollbar
+		  scrollbar: {
+			el: '.swiper-scrollbar',
+		  },
+		});
+        function togglePDFLinks() {
+            const links = document.getElementById('pdf-links');
+            links.classList.toggle('show'); // 클래스 토글
+        }
+	</script>
+</body>
+
+</html>
